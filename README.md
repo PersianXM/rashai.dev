@@ -45,6 +45,7 @@ The visual language follows the artisanal engineering identity:
 
 ## 🛠 Featured Tool Arsenal
 
+- **RashCalendar:** Live Persian (Jalali) calendar on the Windows wallpaper, with Iranian holidays, animated weather and the daily Bing photo. Download: `downloads/RashCalendar.exe`.
 - **Markov Kai'Sa:** Live Lolalytics data scraper & Markov decision chain generator for League of Legends. Calculates mathematical utility score ($U$) rather than raw winrate.
 - **Antigravity Suite:** Advanced developer tools for the Google Antigravity ecosystem, including RTL fixing, OpenCode routing, and model injections.
 - **Gemini Watermark Cleanser:** Synthetic image watermark removal tool for AI-generated visual media.
